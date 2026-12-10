@@ -44,7 +44,7 @@
 ```
   Formación            →  Tecnólogo ADSO · SENA
   Proyecto principal   →  Manager Stock (SaaS)
-  Stack                →  React · TS · FastAPI · SQL
+  Stack                →  React · TS · FastAPI · PostgreSQL
   Áreas                →  Dev · Diseño · Gestión
 ```
 
@@ -61,7 +61,7 @@
 <div align="center">
 <br>
 
-<img src="https://skillicons.dev/icons?i=ts,react,vite,tailwind,py,fastapi,postgres,sqlite,java,kotlin,php,mysql,docker,git,github,ai,ps&theme=dark&perline=9" alt="TypeScript, React, Vite, Tailwind CSS, Python, FastAPI, PostgreSQL, SQLite, Java, Kotlin, PHP, MySQL, Docker, Git, GitHub, Illustrator, Photoshop"/>
+<img src="https://skillicons.dev/icons?i=ts,react,vite,tailwind,py,fastapi,flask,postgres,sqlite,mysql,firebase,java,kotlin,androidstudio,php,docker,kubernetes,githubactions,git,github,ai,ps&theme=dark&perline=11" alt="TypeScript, React, Vite, Tailwind CSS, Python, FastAPI, Flask, PostgreSQL, SQLite, MySQL, Firebase, Java, Kotlin, Android Studio, PHP, Docker, Kubernetes, GitHub Actions, Git, GitHub, Illustrator, Photoshop"/>
 
 <br>
 <br>
@@ -70,11 +70,15 @@
 
 | Área | Tecnologías | Dónde las usé |
 |---|---|---|
-| Frontend | React, TypeScript, Vite, Tailwind CSS | [Manager Stock](https://github.com/JUNI00R89/Manager_Stock-), [Cero](https://github.com/JUNI00R89/CERO_WEB) |
-| Backend | Python, FastAPI, Flask, PHP | [Manager Stock](https://github.com/JUNI00R89/Manager_Stock-), [Cero](https://github.com/JUNI00R89/CERO_WEB), [GmailCleaner](https://github.com/JUNI00R89/Gmail_cleaner), [Steven Academy](https://github.com/JUNI00R89/Steven-Academy) |
-| Bases de datos | PostgreSQL, SQLite, MySQL | [Manager Stock](https://github.com/JUNI00R89/Manager_Stock-), [Steven Academy](https://github.com/JUNI00R89/Steven-Academy) |
-| Móvil | Kotlin, Capacitor (Android) | [PréstamoLab](https://github.com/JUNI00R89/Prestamo_Lab_Android), [Manager Stock](https://github.com/JUNI00R89/Manager_Stock-) |
-| Calidad y despliegue | pytest, Vitest, GitHub Actions, Docker, Render | [Manager Stock](https://github.com/JUNI00R89/Manager_Stock-) |
+| Frontend | React, TypeScript, Vite, Tailwind CSS, Radix UI, Recharts, React Router | [Manager Stock](https://github.com/JUNI00R89/Manager_Stock-), [Cero](https://github.com/JUNI00R89/CERO_WEB) |
+| Backend | Python con FastAPI y Flask, PHP, Java con Vaadin | [Manager Stock](https://github.com/JUNI00R89/Manager_Stock-), [Cero](https://github.com/JUNI00R89/CERO_WEB), [GmailCleaner](https://github.com/JUNI00R89/Gmail_cleaner), [MiNube](https://github.com/JUNI00R89/NUBE), [Steven Academy](https://github.com/JUNI00R89/Steven-Academy), [ParkingView](https://github.com/JUNI00R89/ParkingView) |
+| Bases de datos | PostgreSQL, SQLite, MySQL, Firebase, SQLAlchemy | [Manager Stock](https://github.com/JUNI00R89/Manager_Stock-), [Cero](https://github.com/JUNI00R89/CERO_WEB), [Steven Academy](https://github.com/JUNI00R89/Steven-Academy) |
+| Seguridad | JWT, bcrypt, OAuth 2.0 de Google, roles y permisos | [Manager Stock](https://github.com/JUNI00R89/Manager_Stock-), [Cero](https://github.com/JUNI00R89/CERO_WEB), [GmailCleaner](https://github.com/JUNI00R89/Gmail_cleaner) |
+| Móvil | Kotlin con Jetpack Compose, Java (Android), Capacitor | [PréstamoLab](https://github.com/JUNI00R89/Prestamo_Lab_Android), [Manager Stock](https://github.com/JUNI00R89/Manager_Stock-) (app y lector Bluetooth) |
+| Integraciones | API de Gmail, Mercado Pago, lector de códigos (ZXing) | [GmailCleaner](https://github.com/JUNI00R89/Gmail_cleaner), [Manager Stock](https://github.com/JUNI00R89/Manager_Stock-) |
+| Datos | pandas, NumPy, Matplotlib, Seaborn, Jupyter | [Ciencia de datos](https://github.com/JUNI00R89/Ciencia_datos_Python) |
+| Pruebas | pytest, Playwright, Vitest, Testing Library | [Manager Stock](https://github.com/JUNI00R89/Manager_Stock-) |
+| DevOps y despliegue | GitHub Actions (CI), Docker, Docker Compose, Kubernetes, Render, Termux | [Manager Stock](https://github.com/JUNI00R89/Manager_Stock-), [Steven Academy](https://github.com/JUNI00R89/Steven-Academy), [MiNube](https://github.com/JUNI00R89/NUBE) |
 | Diseño | Illustrator, Photoshop, After Effects | Afiches, presentaciones e interfaces |
 
 <br>

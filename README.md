@@ -5,7 +5,7 @@
 <br>
 
 [![Email](https://img.shields.io/badge/Email-contactar-c8c5be?style=for-the-badge&logo=gmail&logoColor=white&labelColor=111110)](mailto:frankjunior5400@gmail.com)
-[![WhatsApp](https://img.shields.io/badge/WhatsApp-escribir-c8c5be?style=for-the-badge&logo=whatsapp&logoColor=white&labelColor=111110)](https://wa.me/573053088049)
+[![Manager Stock](https://img.shields.io/badge/Manager%20Stock-ver%20app-c8c5be?style=for-the-badge&logo=render&logoColor=white&labelColor=111110)](https://manager-stock-oficial.onrender.com)
 [![Portfolio](https://img.shields.io/badge/Portfolio-ver%20CV-c8c5be?style=for-the-badge&logo=vercel&logoColor=white&labelColor=111110)](https://juni00r89.github.io/CV-FRANK/CV.html)
 
 <img src="assets/divider.svg" width="100%" alt=""/>
@@ -17,12 +17,12 @@
 ## `〔 01 〕` &nbsp; Sobre mí
 
 ```
-✦  Profesional proactivo en análisis y desarrollo de software con enfoque
-   en soluciones innovadoras. Especializado en prevención de violencia y
-   protección de menores, con experiencia en liderazgo de equipos,
-   comunicación efectiva y gestión de proyectos.
+✦  Tecnólogo en Análisis y Desarrollo de Software (SENA) en Medellín.
+   Construyo aplicaciones web completas: frontend en React y TypeScript,
+   APIs en Python (FastAPI) y bases de datos SQL, con pruebas y CI.
 
-   Comprometido con la excelencia organizacional y el aprendizaje continuo.
+   Antes de programar coordiné proyectos y equipos operativos (inventario,
+   logística y capacitaciones), y eso se nota en cómo entiendo un negocio.
    Si tienes un proyecto ambicioso, hablemos.
 ```
 
@@ -34,7 +34,6 @@
 
 **`Nombre`** &nbsp;&nbsp; Frank Junior Benítez Mosquera  
 **`Ubicación`** &nbsp;&nbsp; Medellín, Antioquia 🌆  
-**`Teléfono`** &nbsp;&nbsp; 305 308 8049  
 **`Email`** &nbsp;&nbsp; frankjunior5400@gmail.com  
 **`GitHub`** &nbsp;&nbsp; [github.com/JUNI00R89](https://github.com/JUNI00R89)  
 **`Disponibilidad`** &nbsp;&nbsp; 🟢 `Inmediata`
@@ -43,10 +42,10 @@
 <td width="50%" valign="top">
 
 ```
-  Formación en curso    →  Tecnólogo SENA
-  Proyectos clave       →  4
-  Herramientas          →  10+
-  Áreas                 →  Dev · Diseño · Gestión
+  Formación            →  Tecnólogo ADSO · SENA
+  Proyecto principal   →  Manager Stock (SaaS)
+  Stack                →  React · TS · FastAPI · SQL
+  Áreas                →  Dev · Diseño · Gestión
 ```
 
 </td>
@@ -62,48 +61,21 @@
 <div align="center">
 <br>
 
-<img src="https://skillicons.dev/icons?i=html,css,js,react,vite,nodejs,git,github,ai,ps,ae&theme=dark&perline=11" alt="HTML, CSS, JavaScript, React, Vite, Node.js, Git, GitHub, Illustrator, Photoshop, After Effects"/>
+<img src="https://skillicons.dev/icons?i=ts,react,vite,tailwind,py,fastapi,postgres,sqlite,java,kotlin,php,mysql,docker,git,github,ai,ps&theme=dark&perline=9" alt="TypeScript, React, Vite, Tailwind CSS, Python, FastAPI, PostgreSQL, SQLite, Java, Kotlin, PHP, MySQL, Docker, Git, GitHub, Illustrator, Photoshop"/>
 
 <br>
 <br>
 
 </div>
 
-<table>
-<tr>
-<td width="33%" valign="top">
-
-**Desarrollo & Análisis**
-```
-· Análisis de Sistemas      ██████ Avanzado
-· Desarrollo de Software    ██████ Avanzado
-· Metodologías Ágiles       ████░░ Intermedio
-· JavaScript / React        ████░░ En curso
-```
-
-</td>
-<td width="33%" valign="top">
-
-**Diseño Digital**
-```
-· Adobe Illustrator         ██████ Avanzado
-· Adobe Photoshop           ██████ Avanzado
-· After Effects             ████░░ Intermedio
-```
-
-</td>
-<td width="33%" valign="top">
-
-**Gestión & Ofimática**
-```
-· Microsoft Excel           ██████ Avanzado
-· Microsoft Word            ██████ Avanzado
-· Gestión de Proyectos      ██████ Avanzado
-```
-
-</td>
-</tr>
-</table>
+| Área | Tecnologías | Dónde las usé |
+|---|---|---|
+| Frontend | React, TypeScript, Vite, Tailwind CSS | [Manager Stock](https://github.com/JUNI00R89/Manager_Stock-), [Cero](https://github.com/JUNI00R89/CERO_WEB) |
+| Backend | Python, FastAPI, Flask, PHP | [Manager Stock](https://github.com/JUNI00R89/Manager_Stock-), [Cero](https://github.com/JUNI00R89/CERO_WEB), [GmailCleaner](https://github.com/JUNI00R89/Gmail_cleaner), [Steven Academy](https://github.com/JUNI00R89/Steven-Academy) |
+| Bases de datos | PostgreSQL, SQLite, MySQL | [Manager Stock](https://github.com/JUNI00R89/Manager_Stock-), [Steven Academy](https://github.com/JUNI00R89/Steven-Academy) |
+| Móvil | Kotlin, Capacitor (Android) | [PréstamoLab](https://github.com/JUNI00R89/Prestamo_Lab_Android), [Manager Stock](https://github.com/JUNI00R89/Manager_Stock-) |
+| Calidad y despliegue | pytest, Vitest, GitHub Actions, Docker, Render | [Manager Stock](https://github.com/JUNI00R89/Manager_Stock-) |
+| Diseño | Illustrator, Photoshop, After Effects | Afiches, presentaciones e interfaces |
 
 <br>
 
@@ -142,35 +114,55 @@
 
 <br>
 
-**`I`** &nbsp; **Cero** &nbsp;·&nbsp; *Aplicación de gestión de gastos personales*
+**`I`** &nbsp; **[Manager Stock](https://github.com/JUNI00R89/Manager_Stock-)** &nbsp;·&nbsp; *SaaS de inventario y ventas para negocios pequeños*
 
-> Permite registrar movimientos, visualizar el balance en tiempo real y llevar un control claro de las finanzas del día a día.
+<a href="https://github.com/JUNI00R89/Manager_Stock-"><img src="https://raw.githubusercontent.com/JUNI00R89/Manager_Stock-/main/docs/img/readme/venta.gif" width="100%" alt="Animación de una venta en Manager Stock: se buscan productos, se arma el carrito, se cobra y sale el comprobante"/></a>
 
-`Finanzas Personales` &nbsp; `App`
+> Proyecto formativo SENA en equipo de 3, donde fui líder técnico. Inventario, punto de venta, caja,
+> reportes y módulos para tiendas, restaurantes, hoteles, servicios y bodegas. Funciona sin internet,
+> tiene app de Android y está publicado en la nube. [Abrir la app](https://manager-stock-oficial.onrender.com) · [Descargar APK](https://github.com/JUNI00R89/Manager_Stock-/releases/latest)
 
----
-
-**`II`** &nbsp; **GmailCleaner** &nbsp;·&nbsp; *Herramienta para limpieza masiva de correos*
-
-> Automatiza la limpieza de bandejas de entrada saturadas en Gmail, ahorrando tiempo y espacio de almacenamiento.
-
-`Automatización` &nbsp; `Gmail API`
+`React` &nbsp; `TypeScript` &nbsp; `FastAPI` &nbsp; `PostgreSQL` &nbsp; `GitHub Actions` &nbsp; `Android`
 
 ---
 
-**`III`** &nbsp; **Prevención de Violencia** &nbsp;·&nbsp; *Proyecto institucional*
+**`II`** &nbsp; **[Cero](https://github.com/JUNI00R89/CERO_WEB)** &nbsp;·&nbsp; *Finanzas personales*
 
-> Proyecto para la protección de menores con enfoque de valor compartido. Coordinación de recursos, capacitaciones y materiales educativos.
+> Cuentas, categorías, movimientos, presupuestos y metas de ahorro, con autenticación JWT y roles.
 
-`Impacto Social` &nbsp; `Gestión`
+`FastAPI` &nbsp; `SQLAlchemy` &nbsp; `JWT` &nbsp; `React`
 
 ---
 
-**`IV`** &nbsp; **Integración de Contenidos Digitales** &nbsp;·&nbsp; *Producción creativa*
+**`III`** &nbsp; **[Steven Academy](https://github.com/JUNI00R89/Steven-Academy)** &nbsp;·&nbsp; *Gestión académica*
 
-> Formación técnica en integración de contenidos digitales, aplicando herramientas Adobe para producción creativa y comunicación visual.
+> Estudiantes, notas y observaciones disciplinarias con roles de administrador, docente y estudiante.
 
-`Diseño` &nbsp; `Adobe`
+`PHP` &nbsp; `MySQL` &nbsp; `Docker`
+
+---
+
+**`IV`** &nbsp; **[PréstamoLab](https://github.com/JUNI00R89/Prestamo_Lab_Android)** &nbsp;·&nbsp; *App Android de préstamo de equipos*
+
+> Catálogo, solicitudes con validaciones y seguimiento, hecha con Scrum y pruebas de software.
+
+`Kotlin` &nbsp; `Android` &nbsp; `Scrum`
+
+---
+
+**`V`** &nbsp; **[MiNube](https://github.com/JUNI00R89/NUBE)** &nbsp;·&nbsp; *Un celular viejo convertido en servidor*
+
+> Nube personal en un Android en desuso con Termux y Flask: subir, ver y descargar archivos desde el navegador.
+
+`Python` &nbsp; `Flask` &nbsp; `Termux`
+
+---
+
+**`VI`** &nbsp; **[GmailCleaner](https://github.com/JUNI00R89/Gmail_cleaner)** &nbsp;·&nbsp; *Limpieza masiva de correos*
+
+> Automatiza la limpieza de bandejas de Gmail saturadas con la API de Gmail y OAuth.
+
+`Python` &nbsp; `Flask` &nbsp; `Gmail API`
 
 <br>
 <div align="center"><img src="assets/divider.svg" width="100%" alt=""/></div>
@@ -182,7 +174,7 @@
 
 | # | Período | Título | Institución |
 |---|---|---|---|
-| `I` | `En curso — Dic 2025` | Tecnólogo en Análisis y Desarrollo de Software | SENA · Medellín |
+| `I` | `En curso` | Tecnólogo en Análisis y Desarrollo de Software | SENA · Medellín |
 | `II` | `Diciembre 2024` | Bachiller Técnico en Integración de Contenidos Digitales | Inst. Educativa Alcaldía de Medellín |
 
 <br>
@@ -219,8 +211,6 @@
 [![GitHub](https://img.shields.io/badge/GitHub-JUNI00R89-c8c5be?style=flat-square&logo=github&logoColor=white&labelColor=111110)](https://github.com/JUNI00R89)
 &nbsp;
 [![Portfolio](https://img.shields.io/badge/Portfolio-ver%20CV-c8c5be?style=flat-square&logo=vercel&logoColor=white&labelColor=111110)](https://juni00r89.github.io/CV-FRANK/CV.html)
-&nbsp;
-[![Teléfono](https://img.shields.io/badge/Tel-305%20308%208049-c8c5be?style=flat-square&logo=whatsapp&logoColor=white&labelColor=111110)](https://wa.me/573053088049)
 
 <br><br>
 

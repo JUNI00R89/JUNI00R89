@@ -181,23 +181,7 @@
 <div align="center"><img src="assets/divider.svg" width="100%" alt=""/></div>
 <br>
 
-## `〔 06 〕` &nbsp; GitHub Stats
-
-<div align="center">
-<br>
-
-<img height="170" alt="GitHub Stats" src="https://github-readme-stats.vercel.app/api?username=JUNI00R89&show_icons=true&theme=github_dark&hide_border=true&bg_color=060605&title_color=e4e1da&text_color=9a9a94&icon_color=c8c5be&cache_seconds=86400"/>
-&nbsp;&nbsp;
-<img height="170" alt="Top Lenguajes" src="https://github-readme-stats.vercel.app/api/top-langs/?username=JUNI00R89&layout=compact&theme=github_dark&hide_border=true&bg_color=060605&title_color=e4e1da&text_color=9a9a94&cache_seconds=86400"/>
-
-<br>
-</div>
-
-<br>
-<div align="center"><img src="assets/divider.svg" width="100%" alt=""/></div>
-<br>
-
-## `〔 07 〕` &nbsp; Contacto
+## `〔 06 〕` &nbsp; Contacto
 
 <div align="center">
 <br>
